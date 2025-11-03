@@ -1,0 +1,5 @@
+.styled-table td, .styled-table th {
+    padding: 4px;  /* Reduce el padding para hacer las filas más compactas */
+    font-size: 12px;  /* Reduce el tamaño de la fuente para ahorrar espacio */
+    white-space: nowrap;  /* Evita que el texto se divida en varias líneas */
+}

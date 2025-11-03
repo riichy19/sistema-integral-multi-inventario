@@ -1,0 +1,13 @@
+# Sensibles
+.env
+
+# Dependencias comunes
+vendor/
+node_modules/
+
+# Archivos temporales/IDE
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/

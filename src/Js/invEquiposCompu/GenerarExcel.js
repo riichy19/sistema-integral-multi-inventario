@@ -1,0 +1,1 @@
+document.querySelector('.btn-success').addEventListener('click', function() {window.location.href = 'InvEquiposCompu/GenerarExcel.php';});

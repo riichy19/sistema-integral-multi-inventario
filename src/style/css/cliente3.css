@@ -1,0 +1,40 @@
+.Cerrar-img {
+    width: 40px;
+    /* Ajusta el tamaño de la imagen */
+    height: auto;
+    position: absolute;
+    top: 26px;
+    /* Ajusta la distancia desde la parte superior */
+    right: 50px;
+    /* Ajusta la distancia desde el borde derecho */
+}
+
+.tickets-container {
+    display: flex;
+    justify-content: space-evenly;
+    /* Espacio entre los cajones */
+    align-items: center;
+    height: 10%;
+    /* Asegura que los cajones ocupen toda la altura */
+    padding: 20px;
+}
+
+.ticket-box {
+    background-color: #ebedeeb3;
+    /* Puedes elegir cualquier color de fondo */
+    color: rgb(0, 0, 0);
+    /* Hace que el texto sea blanco */
+    border-radius: 10px;
+    padding: 25px;
+    text-align: center;
+    width: 200px;
+    box-shadow: 0 4px 6px rgba(220, 54, 54, 0.1);
+    transition: transform 0.3s;
+    margin: 5px;
+    /* Agrega margen para separar los cajones */
+}
+
+.ticket-box:hover {
+    transform: scale(1.05);
+    /* Efecto de hover para dar sensación de interactividad */
+}

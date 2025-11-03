@@ -1,0 +1,194 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    background: #f0f0f0;
+}
+
+.sidebar {
+    width: 250px;
+    background: #1f293a;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    margin-bottom: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    margin-bottom: 10px;
+}
+
+.sidebar ul li a {
+    text-decoration: none;
+    color: #fff;
+    padding: 10px;
+    display: block;
+    border-radius: 4px;
+    transition: background 0.3s ease;
+}
+
+.sidebar ul li a:hover {
+    background: #0ef;
+    color: #1f293a;
+}
+
+.content {
+    flex: 1;
+    padding: 20px;
+    position: relative;
+    text-align: center;
+}
+
+.header-container {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.Cerrar-img {
+    width: 37px;
+    height: auto;
+    margin-right: 20px;
+}
+
+.profile-container {
+    display: flex;
+    align-items: center;
+    
+}
+
+.profile-img {
+    width: 37px;
+    height: auto;
+    margin-right: 10px;
+    
+}
+
+.profile-container span {
+    font-size: 16px; /* Ajusta el tamaño de la fuente a tus necesidades */
+    color: #1f293a; /* Color del texto del nombre del usuario */
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    gap: 20px; /* Espacio entre los contenedores */
+    align-items: center; /* Centrar los contenedores */
+}
+
+.square {
+    width: 255px;
+    height: 200px;
+    background-color: #1f293a;
+    color: #fff;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-content: center;
+}
+
+.small-button {
+    padding: 7px 14px; /* Tamaño del botón */
+    font-size: 13px; /* Tamaño del texto del botón */
+    background-color: #0ef; /* Color de fondo del botón */
+    color: #1f293a; /* Color del texto del botón */
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.small-button:hover {
+    background-color: #fff; /* Color de fondo del botón al pasar el mouse */
+    color: #1f293a; /* Color del texto del botón al pasar el mouse */
+}
+
+.select-container {
+    margin: 35px 0;
+}
+
+.select-container label {
+    display: block;
+    font-size: 1em;
+    color: #1f293a;
+    margin-bottom: 10px;
+}
+
+.select-container select {
+    width: 20%;
+    height: 31px; /* Altura similar a los input en tu proyecto */
+    background: transparent;
+    border: 3px solid #2c4766;
+    outline: none;
+    border-radius: 40px;
+    font-size: 1em;
+    color: #1f293a;
+    padding: 0 21px;
+    transition: .5s ease;
+}
+
+.select-container select:focus {
+    border-color: #0ef;
+}
+
+.table-container {
+    margin: 35px 0;
+    overflow-x: auto;
+}
+
+.styled-table {
+    border-collapse: collapse;
+    margin: 25px 0;
+    font-size: 0.9em;
+    min-width: 400px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+    width: 77%;
+}
+
+.styled-table thead tr {
+    background-color: #1f293a;
+    color: #ffffff;
+    text-align: left;
+}
+
+.styled-table th,
+.styled-table td {
+    padding: 12px 15px;
+}
+
+.styled-table tbody tr {
+    border-bottom: 1px solid #dddddd;
+}
+
+.styled-table tbody tr:nth-of-type(even) {
+    background-color: #f3f3f3;
+}
+
+.styled-table tbody tr:last-of-type {
+    border-bottom: 2px solid #1f293a;
+}
+
+.styled-table tbody tr.active-row {
+    font-weight: bold;
+    color: #1f293a;
+}
+
